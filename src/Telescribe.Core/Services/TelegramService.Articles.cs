@@ -505,8 +505,11 @@ public partial class TelegramService
 
     private static string NormalizeForComparison(string text)
     {
-        return Regex.Replace(text ?? string.Empty, @"[#*_`~]", string.Empty).Trim();
+        return MarkdownFormattingRegex().Replace(text ?? string.Empty, string.Empty).Trim();
     }
+
+    [GeneratedRegex(@"[#*_`~]", RegexOptions.None, 1_000)]
+    private static partial Regex MarkdownFormattingRegex();
 
     private string ConvertPageBlockToMarkdown(PageBlock block, Page page, Dictionary<long, string> photoMap, Dictionary<long, string> documentMap, int depth)
     {

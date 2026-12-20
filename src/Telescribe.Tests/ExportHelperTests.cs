@@ -35,6 +35,7 @@ public class ChannelReferenceTests
     [Theory]
     [InlineData("My Channel Title")]
     [InlineData("عنوان کانال")]
+    [InlineData("http://t.me/mychannel")]
     public void Anything_else_is_a_title(string input)
     {
         var reference = ChannelReference.Parse(input);

@@ -17,7 +17,7 @@ public sealed record ChannelReference(string? Username, long? Id, string? Title)
             return new ChannelReference(null, null, null);
         }
 
-        foreach (var prefix in new[] { "https://t.me/", "http://t.me/", "https://telegram.me/", "t.me/", "telegram.me/" })
+        foreach (var prefix in new[] { "https://t.me/", "https://telegram.me/", "t.me/", "telegram.me/" })
         {
             if (text.StartsWith(prefix, StringComparison.OrdinalIgnoreCase))
             {
