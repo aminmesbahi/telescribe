@@ -7,7 +7,7 @@
     <PackageVersion Include="Markdig" Version="1.8.0" />
     <PackageVersion Include="Microsoft.Extensions.AI.OpenAI" Version="11.1.0" />
     <PackageVersion Include="WordPressPCL" Version="3.0.0" />
-    <PackageVersion Include="WTelegramClient" Version="4.4.13" />
+    <PackageVersion Include="WTelegramClient" Version="4.4.14" />
     <!-- Console -->
     <PackageVersion Include="System.CommandLine" Version="3.0.1" />
     <PackageVersion Include="Microsoft.Extensions.Configuration" Version="11.0.1" />
